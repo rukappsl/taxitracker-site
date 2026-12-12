@@ -96,7 +96,7 @@ function unsubscribe() {
 function thanks(a) {
   card.innerHTML = '<h1>Thank you!</h1><div class="answer">' + a.label + '</div><p>' + a.say + '</p>' +
     '<label for="more">' + a.ask + ' <span class="note">(optional)</span></label><textarea id="more" maxlength="2000"></textarea>' +
-    '<button id="send">Send to Ranga</button>';
+    '<button id="send">Send to Steve</button>';
   document.getElementById('send').onclick = function () {
     var text = document.getElementById('more').value.trim();
     var done = function () {
