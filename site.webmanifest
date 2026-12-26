@@ -1,0 +1,15 @@
+{
+  "name": "RUK APPSL",
+  "short_name": "RUK APPSL",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#04262e",
+  "theme_color": "#04262e",
+  "icons": [
+    {
+      "src": "/assets/brand/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
