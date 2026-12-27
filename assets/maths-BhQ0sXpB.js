@@ -1,0 +1,1 @@
+import{E as e,p as t}from"./chrome-D_eiDu1A.js";import{o as n}from"./index-CUKaM8qy.js";var r=e(),i=()=>(0,r.jsx)(n,{app:t});export{i as component};
